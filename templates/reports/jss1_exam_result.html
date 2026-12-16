@@ -2504,6 +2504,11 @@ function clearDataFields() {
     document.getElementById('total-marks-obtainable').value = '';
     document.getElementById('percentage-value').value = '';
     document.getElementById('result-value').value = '';
+
+    // Also clear both comment fields when clearing the report sheet
+    document.getElementById('teacherRemarks').value = '';
+    document.getElementById('principalRemarks').value = '';
+
     usedSubjects.clear();
     updateAllDropdowns();
     showToast('All data fields cleared successfully!', 'success');
